@@ -110,7 +110,4 @@ Program dibagi menjadi tahap-tahap yang masing-masing menjawab satu konsep aljab
 - Farras Rasikh Nurdiana (5054261046)
 - Igor Hanggoro Danishwara (5054261021)
 - Farrel Imtinan Ramadhan (5054261039)
-
-## Lisensi
-
-Tentukan lisensi sebelum repository dipublikasikan. Dataset yang dipakai tunduk pada lisensi Kaggle dan sumber aslinya.
+  
