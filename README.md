@@ -2,8 +2,6 @@
 
 Proyek ini menerapkan konsep aljabar linear, yaitu matriks, least squares, nilai dan vektor eigen, PCA, dan SVD, untuk menganalisis faktor sosial-ekonomi dan kesehatan yang berkaitan dengan angka harapan hidup. Analisis dilakukan pada data WHO dan World Bank versi updated.
 
-Proyek ini dibuat sebagai studi kasus mata kuliah **Aljabar Linear**.
-
 ## Pertanyaan Penelitian
 
 1. Variabel sosial-ekonomi dan kesehatan mana yang paling berasosiasi dengan harapan hidup?
